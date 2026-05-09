@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Catálogo TMDB com Filtro</title>
+    <link rel="stylesheet" href="atv sty.css">
+    <style>
+        body { font-family: 'Arial', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #141414; color: white; padding: 20px; }
+        .search-container { text-align: center; margin-bottom: 30px; }
+        #busca { padding: 12px; width: 300px; border-radius: 25px; border: none; outline: none; font-size: 1rem; }
+        
+        #lista-filmes { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .card { width: 220px; background: #222; padding: 15px; border-radius: 12px; transition: transform 0.2s; }
+        .card:hover { transform: scale(1.05); }
+        .card img { width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.5); }
+        .card h3 { font-size: 1.1rem; margin: 12px 0 5px 0; min-height: 50px; }
+        .generos { color: #e50914; font-size: 0.8rem; font-weight: bold; margin-bottom: 8px; }
+        .descricao { font-size: 0.85rem; color: #bbb; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    </style>
+</head>
+<body>
+
+    <div class="search-container">
+        <input type="text" id="busca" placeholder="Digite o título ou palavra da descrição...">
+    </div>
+
+    <div id="lista-filmes">Carregando filmes...</div>
+
+    <script src="jshsc.js"></script>
+</body>
+</html>
